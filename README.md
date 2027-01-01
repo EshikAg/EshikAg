@@ -40,7 +40,11 @@ I'm a Computer Science Engineering student specialising in Data Science, passion
 
 ### LeetCode corner
 
-[![LeetCode Stats](https://leetcard.jacoblin.cool/EshikaAg?theme=light&font=Nunito&ext=activity)](https://leetcode.com/EshikaAg/)
+<a href="https://leetcode.com/EshikaAg/"> <img src="https://leetcard.jacoblin.cool/EshikaAg?theme=light&amp;font=Nunito" alt="LeetCode statistics" width="500" /> </a>
+
+daily consistency · last 52 weeks
+
+<a href="https://leetcode.com/EshikaAg/"> <img src="https://leetcard.jacoblin.cool/EshikaAg?theme=light&amp;font=Nunito&amp;ext=heatmap" alt="LeetCode daily submission heatmap" width="500" /> </a>
 
 ---
 
