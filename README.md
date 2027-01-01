@@ -1,16 +1,63 @@
-## Hi there 👋
+## Hi, I'm Eshika
 
-<!--
-**EshikAg/EshikAg** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+### `software developer` · `AI & data science enthusiast` · `curious mind`
 
-Here are some ideas to get you started:
+Welcome to my little corner of GitHub! 
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+I'm a Computer Science Engineering student specialising in Data Science, passionate about building things that solve real problems, exploring AI, and turning ideas into functional applications.
+
+---
+
+### A little about me
+
+- 🎓 B.E. Computer Science Engineering (Data Science) — Expected 2027
+- 🤖 Interested in Artificial Intelligence, Machine Learning & Data Science
+- 💻 Love building projects that combine creativity and technology
+- 🔐 Honours in Cyber Security
+- 📚 Always curious, always learning something new!
+
+---
+
+### My tech stack
+
+**Languages**
+
+`Python` · `Java` · `C` · `JavaScript` · `SQL`
+
+**AI / Data Science**
+
+`NumPy` · `Pandas` · `Scikit-learn` · `Matplotlib` · `Machine Learning`
+
+**Web Development**
+
+`React` · `Next.js` · `HTML` · `CSS` · `Tailwind CSS`
+
+**Tools & Databases**
+
+`Git` · `GitHub` · `MySQL` · `PostgreSQL` · `SQLite`
+
+---
+
+### LeetCode corner
+
+[![LeetCode Stats](https://leetcard.jacoblin.cool/EshikaAg?theme=light&font=Nunito&ext=activity)](https://leetcode.com/EshikaAg/)
+
+---
+
+### Currently exploring
+
+- Generative AI & AI Agents
+- Graph Neural Networks
+- Building scalable full-stack applications
+- Data-driven problem solving
+- Strengthening DSA and problem-solving skills
+
+---
+
+### Let's connect!
+
+I'm always happy to connect, collaborate, exchange ideas and learn from fellow developers!
+
+---
+
+<sub>˚₊‧꒰ა ☆ ໒꒱ ‧₊˚ Thanks for stopping by! Keep building, keep growing.</sub>
