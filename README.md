@@ -4,17 +4,17 @@
 
 Welcome to my little corner of GitHub! 
 
-I'm a Computer Science Engineering student specialising in Data Science, passionate about building things that solve real problems, exploring AI, and turning ideas into functional applications.
+I'm a Computer Science Engineering (Data Science) student, passionate about building things that solve real problems, exploring AI, and turning ideas into functional applications.
 
 ---
 
 ### A little about me
 
-- 🎓 B.E. Computer Science Engineering (Data Science) — Expected 2027
-- 🤖 Interested in Artificial Intelligence, Machine Learning & Data Science
-- 💻 Love building projects that combine creativity and technology
-- 🔐 Honours in Cyber Security
-- 📚 Always curious, always learning something new!
+⊹ B.E. Computer Science Engineering (Data Science) — Expected 2027
+⊹ Interested in Artificial Intelligence, Machine Learning & Data Science
+⊹ Love building projects that combine creativity and technology
+⊹ Honours in Cyber Security
+⊹ Always curious, always learning something new!
 
 ---
 
@@ -22,7 +22,7 @@ I'm a Computer Science Engineering student specialising in Data Science, passion
 
 **Languages**
 
-`Python` · `Java` · `C` · `JavaScript` · `SQL`
+`Python` · `Java` · `C` · `SQL`
 
 **AI / Data Science**
 
@@ -30,11 +30,11 @@ I'm a Computer Science Engineering student specialising in Data Science, passion
 
 **Web Development**
 
-`React` · `Next.js` · `HTML` · `CSS` · `Tailwind CSS`
+`React` · `HTML` · `CSS` · `JavaScript`
 
 **Tools & Databases**
 
-`Git` · `GitHub` · `MySQL` · `PostgreSQL` · `SQLite`
+`Git` · `GitHub` · `MySQL`
 
 ---
 
@@ -46,11 +46,11 @@ I'm a Computer Science Engineering student specialising in Data Science, passion
 
 ### Currently exploring
 
-- Generative AI & AI Agents
-- Graph Neural Networks
-- Building scalable full-stack applications
-- Data-driven problem solving
-- Strengthening DSA and problem-solving skills
+⊹ Generative AI & AI Agents
+⊹ Graph Neural Networks
+⊹ Building scalable full-stack applications
+⊹ Data-driven problem solving
+⊹ Strengthening DSA and problem-solving skills
 
 ---
 
@@ -60,4 +60,4 @@ I'm always happy to connect, collaborate, exchange ideas and learn from fellow d
 
 ---
 
-<sub>˚₊‧꒰ა ☆ ໒꒱ ‧₊˚ Thanks for stopping by! Keep building, keep growing.</sub>
+<sub>˚₊‧꒰ა ☆ ໒꒱ ‧₊˚ Thanks for stopping by!</sub>
